@@ -1,0 +1,264 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: system-ui;
+}
+header{
+    width: 98.6%;
+    height: 50px;
+    background-color: #0e8eea;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.user-info{
+    display: flex;
+    align-items: center;
+    padding-left: 100px;
+}
+.user-info h2{
+    text-transform: capitalize;
+    color: #fff;
+}
+.photo{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 15px;
+    object-fit: cover;
+}
+.hospital-name{
+    padding-right: 100px;
+}
+.hospital-name{
+    text-transform: capitalize;
+    color: #fff;
+}
+.paitent-info{
+    width: 95%;
+    height: 600px;
+    position: relative;
+    top: 60px;
+    margin-left: 40px;
+    box-shadow: 2px 2px 10px 5px gray;
+}
+.paitent-info h2{
+    text-align: center;
+    padding-top: 15px;
+    font-size: 40px;
+    text-transform: capitalize;
+}
+.main-info{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    width: 90%;
+    padding-left: 20px;
+}
+.main-info input{
+    width: 400px;
+    height: 40px;
+    font-size: 25px;
+    padding-left: 16px;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid grey;
+}
+#city{
+    width: 135px;
+    display: inline-block;
+    text-transform: capitalize;
+    font-size: 20px;
+    outline: none;
+    border-radius: 5px;
+}
+.paid-reason{
+    margin-top: 45px;
+    display: flex;
+    align-items: center;
+    width: 90%;
+    margin-left: 50px;
+}
+#checking-options{
+    width: 125px;
+    display: inline-block;
+    text-transform: capitalize;
+    font-size: 20px;
+    height: 40px;
+    outline: none;
+    border-radius: 5px;
+}
+.prices
+{
+    margin-left: 120px;
+ /*   border: 2px solid red;   */
+    display: flex;
+}
+.prices input{
+    width: 300px;
+    height: 40px;
+    font-size: 25px;
+    padding-left: 16px;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid rgb(114, 111, 111);
+}
+#still{
+    margin-left: 35px;
+}
+.male{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 160px;
+}
+.male input{
+    width: 20px;
+    height: 20px;
+}
+.female{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-left: 30px;
+}
+.female input{
+    width: 20px;
+    height: 20px;
+}
+.male label , .female label{
+    font-size: 19px;
+}
+.addition-info{
+    margin-left: 50px;
+   /* border: 2px solid red;  */
+    display: flex;
+    justify-content: space-between;
+    margin-top: 55px;
+    width: 50%;
+}
+.addition-info select{
+    width: 135px;
+    display: inline-block;
+    text-transform: capitalize;
+    font-size: 20px;
+    height: 40px;
+    outline: none;
+    border-radius: 5px;
+}
+.addition-info input{
+    width: 400px;
+    height: 40px;
+    font-size: 25px;
+    padding-left: 16px;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid grey;
+}
+.buttons{
+    margin: auto;
+    /*border: 2px solid red;*/
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    top: 70px;
+}
+.buttons button{
+    width: 45%;
+    height: 45px;
+    font-size: 30px;
+    text-transform: capitalize;
+    border: none;
+    background-color: #0e8eea;
+    color: rgb(255, 255, 255);
+    transition: 0.5s;
+}
+.buttons button:hover{
+    background-color: blue;
+}
+table{
+    margin-top: -10px;
+    width: 99%;
+    text-align: center;
+    margin-left: 10px;
+}
+table th{
+    font-size: 25px;
+    text-transform: capitalize;
+}
+tbody tr td{
+    
+    font-size: 25px;
+    margin-top: 50px;
+    position: relative;
+    top: 10px;
+}
+tbody tr td button{
+    width: 100px;
+    height: 35px;
+    font-size: 23px;
+    background-color: #fff;
+    text-transform: capitalize;
+}
+#update{
+    border: 2px solid green;
+    color: green;
+    transition: 0.5s;
+}
+#delet{
+    border: 2px solid red;
+    color: red;
+    transition: 0.5s;
+}
+tbody tr{
+    position: relative;
+    bottom: 20px;
+}
+#search{
+    margin-top: 100px;
+    width: 95%;
+    height: 60px;
+    margin-left: 40px;
+    font-size: 28px;
+    padding-left: 30px;
+    padding-right: 30px;
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid grey;
+    margin-bottom:50px ;
+}
+#paietent-count{
+    margin-bottom:60px ;
+    margin-left: 40px;
+}
+#deletall{
+    width: 97.5%;
+    height: fit-content;
+    font-size: 30px;
+    padding-bottom: 5px;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+    color: white;
+    background-color: #0e8eea;
+    border: none;
+    transition: 0.5s;
+}
+#deletall:hover{
+    background-color: blue;
+    color: white;
+}
+#update:hover{
+    background-color: green;
+    color: white;
+}
+#delet:hover{
+    background-color: red;
+    color: white;
+}
+.addition-info #needs{
+    width: 195px;
+    margin-right: 50px;
+    margin-left: 50px;
+}

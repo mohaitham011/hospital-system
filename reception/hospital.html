@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>hospital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- header-->
+    <header>
+        <div class="user-info">
+            <img class="photo" src="doctor.jpg"></>
+            <h2>hi user clinic</h2>
+        </div>
+        <div class="hospital-name">
+            <h2>california hospital</h2>
+        </div>
+    </header>
+
+    <!-- // Dashboard //-->
+    <div class="paitent-info">
+        <h2>reciption screen</h2>
+        <div class="main-info">
+            <input type="text" id="paietent-name" placeholder="paietent-name">
+            <input type="number" id="age" placeholder="paitent-age">
+            <select id="city">
+                <option>dameitta</option>
+                <option>cairo</option>
+                <option>alexandria</option>
+                <option> mansora</option>
+                <option>sharkia</option>
+                <option>gharbia</option>
+                <option>qaliobia</option>
+                <option>swiz</option>
+                <option>monofia</option>
+                <option>minia</option>
+            </select>
+        </div>
+
+        <!-- paid and reason-->
+        <div class="paid-reason">
+            <select id="checking-options">
+                <option id="checking">checking</option>
+                <option id="following">following</option>
+                <option id="changeing">changeing</option>
+            </select>
+            <div class="prices">
+            <input onkeyup="moneyStill()" type="number" id="paid" placeholder="paid">
+            <input type="number" id="still" placeholder="still">
+            <div class="male">
+                <label>male</label>
+                <input type="radio" id="male" name="check-type">
+            </div>
+            <div class="female">
+                <label>female</label>
+                <input type="radio" id="female" name="check-type">
+            </div>
+            </div>
+        </div>
+        <div class="addition-info">
+            <select id="feeling">
+                <option>normal</option>
+                <option>breaking</option>
+                <option>experiment</option>
+            </select>
+            <select id="needs">
+                <option>clinic needs</option>
+                <option>experiment needs</option>
+                <option>inside needs</option>
+            </select>
+            <input type="text" id="needs-price" placeholder="needs price">
+        </div>
+        <div class="buttons">
+            <button id="submit">submit</button>
+            <button id="cancel">cancel</button>
+        </div>
+    </div>
+    <input onkeyup="searchPaitent(this.value)" type="search" id="search" placeholder="find paitent">
+    <!--// table \\-->
+    <div id="paietent-count">
+        
+    </div>
+    <table>
+        <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>age</th>
+            <th>city</th>
+            <th>visiting</th>
+            <th>paid</th>
+            <th>still</th>
+            <th>feel</th>
+            <th>needs</th>
+            <th>price</th>
+            <th>update</th>
+            <th>delet</th>
+        </tr>
+
+        <tbody id="tbody">
+
+        </tbody>
+    
+    </table>
+
+    <script src="main.js"></script>
+</body>
+</html>
